@@ -1,135 +1,1105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F8F7F4">
-  <meta name="description" content="Hengky Kurniawan — Developer, Informatics Student and Technology Enthusiast">
-  <title>Hengky Kurniawan — Developer & Informatics Student</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
-  <button class="scroll-ring" id="scrollRing" type="button" aria-label="Back to top">
-    <svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-track" cx="22" cy="22" r="19"/><circle class="ring-fill" id="ringFill" cx="22" cy="22" r="19"/></svg>
-    <span class="ring-arrow" aria-hidden="true">↑</span>
-  </button>
-  <header class="site-header" id="navbar">
-    <a href="#home" class="brand" aria-label="Hengky Kurniawan, home"><span>H.K</span><i></i></a>
-    <button class="menu-toggle" id="mobileToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
-    <nav class="site-nav" id="navLinks" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#skills">Capabilities</a><a href="#projects">Projects</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="btn-pill header-cta" href="#contact"><span>Let’s talk</span><span class="pill-arrow" aria-hidden="true">↗</span></a>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#dceeff" />
+    <meta
+      name="description"
+      content="Hengky Kurniawan — Developer, Informatics Student and Technology Enthusiast"
+    />
+    <title>Hengky Kurniawan — Developer & Informatics Student</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hengky Kurniawan — Developer &amp; Informatics Student" />
+    <meta property="og:description" content="Portofolio web, desain digital, AI, dan IoT." />
+    <!-- Setelah online, ganti dengan alamat lengkap: https://domainmu/og.png -->
+    <meta property="og:image" content="/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@500;600;700;800&display=swap" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="slush.css" />
+  </head>
+  <body>
+    <div class="preloader" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke="#000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><g fill="#ffd731"><circle cx="50" cy="50" r="45"/></g><ellipse cx="39" cy="44" rx="5" ry="7"/><ellipse cx="61" cy="44" rx="5" ry="7"/><path fill="none" d="M34 62Q50 80 66 62"/></svg><b>HENGKY</b></div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <button
+      class="scroll-ring"
+      id="scrollRing"
+      type="button"
+      aria-label="Back to top"
+    >
+      <svg viewBox="0 0 44 44" aria-hidden="true">
+        <circle class="ring-track" cx="22" cy="22" r="19" />
+        <circle class="ring-fill" id="ringFill" cx="22" cy="22" r="19" />
+      </svg>
+      <span class="ring-arrow" aria-hidden="true">↑</span>
+    </button>
+    <div class="ticker" aria-hidden="true"><div><span>Open to new opportunities ✦ Web Developer ✦ Informatics Student ✦ </span><span>Open to new opportunities ✦ Web Developer ✦ Informatics Student ✦ </span><span>Open to new opportunities ✦ Web Developer ✦ Informatics Student ✦ </span><span>Open to new opportunities ✦ Web Developer ✦ Informatics Student ✦ </span></div></div>
+    <header class="site-header" id="navbar">
+      <a href="#home" class="brand" aria-label="Hengky Kurniawan, home"
+        ><span>H.K</span><i></i
+      ></a>
+      <button
+        class="menu-toggle"
+        id="mobileToggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="navLinks" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Capabilities</a
+        ><a href="#projects">Projects</a><a href="#certificates">Certificates</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn-pill header-cta" href="#contact"
+        ><span>Let’s talk</span
+        ><span class="pill-arrow" aria-hidden="true">↗</span></a
+      >
+    </header>
 
-  <main>
-    <section class="hero page-wrap" id="home">
-      <div class="hero-copy">
-        <div class="availability"><span class="pulse"></span> Open to new opportunities <span class="availability-separator">/</span> <span id="typingText">Web Developer</span></div>
-        <h1 class="hero-title">
-          <span class="title-mask"><span class="title-line">Ideas into</span></span>
-          <span class="title-mask"><span class="title-line"><em class="serif">digital</em> <span class="sketch-word">experiences<span class="accent-dot">.</span><svg class="pencil pencil-underline" viewBox="0 0 320 26" aria-hidden="true" preserveAspectRatio="none"><path pathLength="1" d="M8 17C78 7 168 6 312 12"/><path pathLength="1" d="M34 22c64-5 152-6 232-2"/></svg></span></span></span>
-        </h1>
-        <p class="hero-lead">Mahasiswa Informatika yang tertarik pada pengembangan perangkat lunak, desain digital, Artificial Intelligence, dan Internet of Things. Senang mengeksplorasi teknologi, membangun sesuatu, dan terus belajar dari setiap proses.</p>
-        <div class="hero-actions">
-          <a href="#contact" class="btn-pill"><span>Let’s talk</span><span class="pill-arrow" aria-hidden="true">↗</span></a>
-          <a href="#projects" class="btn-pill btn-pill-outline"><span>View projects</span><span class="pill-arrow" aria-hidden="true">↗</span></a>
-          <svg class="pencil pencil-arrow" viewBox="0 0 90 60" aria-hidden="true"><path pathLength="1" d="M82 6C60 8 26 18 12 44"/><path pathLength="1" d="M12 44l4-16"/><path pathLength="1" d="M12 44l16-2"/></svg>
+    <main>
+      <section class="hero page-wrap" id="home">
+        <svg class="ribbon" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g><g class="l1"><path class="t1" d="M900-60C600 130 110 270 90 500S220 790 420 730 1080 520 1350 480 1560 640 1440 760L1180 980"/><path class="t2" d="M1190-80C1160 90 1270 190 1370 100"/></g><g class="l2"><path class="t1" d="M900-60C600 130 110 270 90 500S220 790 420 730 1080 520 1350 480 1560 640 1440 760L1180 980"/><path class="t2" d="M1190-80C1160 90 1270 190 1370 100"/></g><g class="l3"><path class="t1" d="M900-60C600 130 110 270 90 500S220 790 420 730 1080 520 1350 480 1560 640 1440 760L1180 980"/><path class="t2" d="M1190-80C1160 90 1270 190 1370 100"/></g></g></svg>
+        <div class="hero-copy">
+          <h1 class="mega" aria-label="Hengky"><span aria-hidden="true">H</span><span aria-hidden="true">E</span><span aria-hidden="true">N</span><span aria-hidden="true">G</span><span aria-hidden="true">K</span><span aria-hidden="true">Y</span><span class="stk art a-rocket" aria-hidden="true"><svg viewBox="0 0 100 120" stroke="#000" stroke-width="3" stroke-linejoin="round"><g transform="rotate(-25 50 60)"><path class="flame" fill="#ffd731" d="M38 90Q50 125 62 90Z"/><path fill="#fb4903" d="M30 55Q5 70 10 100L34 84ZM70 55Q95 70 90 100L66 84Z"/><path fill="#fff" d="M50 4C78 26 76 66 66 92H34C24 66 22 26 50 4Z"/><path fill="#fb4903" d="M50 4Q64 15 69 29H31Q36 15 50 4Z"/><circle cx="50" cy="48" r="11" fill="#4da2ff"/></g></svg></span><span class="stk art a-smile" aria-hidden="true"><svg viewBox="0 0 110 100" stroke="#000" stroke-width="3" stroke-linejoin="round"><ellipse cx="55" cy="56" rx="50" ry="40" fill="#e0a800"/><ellipse cx="55" cy="47" rx="50" ry="40" fill="#ffd731"/><g class="eyes"><ellipse cx="44" cy="37" rx="10" ry="12" fill="#fff"/><ellipse cx="66" cy="35" rx="10" ry="12" fill="#fff"/><circle cx="47" cy="34" r="6" fill="#000"/><circle cx="69" cy="32" r="6" fill="#000"/></g><path fill="none" d="M28 57Q55 80 84 53"/></svg></span><span class="stk art a-coin" aria-hidden="true"><svg viewBox="0 0 110 100" stroke="#000" stroke-width="3" stroke-linejoin="round"><ellipse cx="55" cy="55" rx="50" ry="42" fill="#2fb277"/><ellipse cx="55" cy="48" rx="50" ry="42" fill="#55db9c"/><ellipse cx="55" cy="48" rx="36" ry="30" fill="none"/><text x="55" y="60" text-anchor="middle" font="700 32px Inter" style="font:700 32px Inter,sans-serif" stroke="none">HK</text><path fill="#fff" d="M92 4l4 12 12 4-12 4-4 12-4-12-12-4 12-4Z"/></svg></span><span class="stk art a-wallet" aria-hidden="true"><svg viewBox="0 0 120 100" stroke="#000" stroke-width="3" stroke-linejoin="round"><path fill="#fff" d="M18 34L72 6l12 24Z"/><path fill="#55db9c" d="M36 34L88 12l8 22Z"/><g transform="rotate(-10 60 60)"><rect x="12" y="36" width="96" height="60" rx="12" fill="#000"/><rect x="12" y="28" width="96" height="60" rx="12" fill="#5c4ade"/><rect x="82" y="48" width="30" height="18" rx="8" fill="#5c4ade"/></g></svg></span></h1>
+          <p class="tagline">Ideas into digital experiences.</p>
+          <div class="hero-actions"><a href="#projects" class="btn-pill btn-pill-outline">View projects</a><a href="https://github.com/KetoprakRebus" class="btn-pill btn-pill-outline" target="_blank" rel="noopener"><i class="ph-fill ph-github-logo"></i> Lihat GitHub</a></div>
         </div>
-        <div class="social-row"><span>Find me</span><a href="https://github.com/KetoprakRebus" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/hengky-kurniawan-4704b2332/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/_hengkyyyy16?igsh=dXUwb3dtd3FoY3A4" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
-      </div>
-      <figure class="portrait-card">
-        <img src="img/WhatsApp Image 2025-09-20 at 08.57.59_0c861d0e.jpg" alt="Hengky Kurniawan" fetchpriority="high">
-        <figcaption class="portrait-badge"><span class="pulse"></span> Lampung, Indonesia • Informatics Student</figcaption>
-      </figure>
-    </section>
+      </section>
+      <section class="showcase"><figure class="shot"><img src="img/pinai.png" alt="Project FinAI" /></figure><figure class="portrait-card">
+          <img
+            src="img/WhatsApp Image 2025-09-20 at 08.57.59_0c861d0e.jpg"
+            alt="Hengky Kurniawan"
+            fetchpriority="high"
+          />
+          <figcaption class="portrait-badge">
+            <span class="pulse"></span> Lampung, Indonesia • Informatics Student
+          </figcaption>
+        </figure><figure class="shot"><img src="img/smartcity.png" alt="Project Smart City" /></figure></section>
+      <section class="statement" aria-label="Web, desain, dan IoT dalam satu portofolio">
+        <p>Web <span class="stk s-code" aria-hidden="true">&lt;/&gt;</span> &amp; Desain</p><p><span class="stk s-ok" aria-hidden="true">✓</span> AI &amp; IoT <span class="stk s-ui" aria-hidden="true">UI</span></p><p>Satu Portofolio <span class="stk s-star" aria-hidden="true">★</span></p>
+      </section>
+      <section class="deck" aria-label="Fokus"><div class="deck-track">
+        <article class="c1"><h3>Web Development</h3><b>&lt;/&gt;</b></article><article class="c2"><h3>UI/UX Design</h3><b>✎</b></article>
+        <article class="c3"><h3>Internet of Things</h3><b>⌁</b></article><article class="c4"><h3>Artificial Intelligence</h3><b>✦</b></article>
+        <article class="c5"><h3>Terus Belajar</h3><b>↗</b></article></div></section>
 
-    <section class="section page-wrap" id="about">
-      <div class="section-kicker"><span>01 / About</span><span>A little introduction</span></div>
-      <div class="section-heading"><p class="eyebrow">WHO I AM</p><h2>Beyond the <span class="sketch-word">code.<svg class="pencil pencil-underline" viewBox="0 0 220 26" aria-hidden="true" preserveAspectRatio="none"><path pathLength="1" d="M6 17C60 8 140 6 214 13"/><path pathLength="1" d="M26 22c46-4 112-5 170-2"/></svg></span></h2></div>
-      <div class="about-bento">
-        <div class="about-panel">
-          <p class="about-lead">Technology is not only about writing code. It’s about creating things that bring value.</p>
-          <div class="about-copy"><p>Nama saya Hengky Kurniawan, mahasiswa S1 Informatika yang memiliki minat dalam pengembangan perangkat lunak, desain digital, dan teknologi terbaru.</p><p>Saya senang mengeksplorasi berbagai tools, mempelajari teknologi baru, serta mengembangkan proyek yang menggabungkan kreativitas dan teknologi.</p><p>Mulai dari website, aplikasi, hingga Artificial Intelligence dan Internet of Things, setiap proyek menjadi kesempatan untuk terus belajar dan berkembang.</p></div>
-          <dl class="facts"><div><dt>Location</dt><dd>Lampung, Indonesia</dd></div><div><dt>Education</dt><dd>S1 Informatika</dd></div><div><dt>Interest</dt><dd>Technology</dd></div></dl>
-          <blockquote class="quote-card"><span>“</span><p>Great things are built one line of code at a time.</p><cite>— Personal philosophy</cite></blockquote>
+      <section class="section page-wrap" id="about">
+        <div class="section-kicker">
+          <span>01 / About</span><span>A little introduction</span>
         </div>
-        <div class="terminal"><div class="terminal-top"><span class="terminal-dots"><i></i><i></i><i></i></span><span>hengky@portfolio: ~</span><span class="terminal-online">● ONLINE</span></div><div class="terminal-content"><div class="terminal-output" id="terminalOutput"><p>Welcome to Hengky's interactive terminal.</p><p>Type <b>help</b> to see available commands.</p></div><form id="terminalForm"><label for="terminalInput">visitor@hengky:~$</label><input id="terminalInput" autocomplete="off" spellcheck="false" placeholder="type a command..."></form></div></div>
+        <div class="section-heading">
+          <p class="eyebrow">WHO I AM</p>
+          <h2>
+            Beyond the
+            <span class="sketch-word"
+              >code.<svg
+                class="pencil pencil-underline"
+                viewBox="0 0 220 26"
+                aria-hidden="true"
+                preserveAspectRatio="none"
+              >
+                <path pathLength="1" d="M6 17C60 8 140 6 214 13" />
+                <path pathLength="1" d="M26 22c46-4 112-5 170-2" /></svg
+            ></span>
+          </h2>
+        </div>
+        <div class="about-bento">
+          <div class="about-panel">
+            <p class="about-lead">
+              Technology is not only about writing code. It’s about creating
+              things that bring value.
+            </p>
+            <div class="about-copy">
+              <p>
+                Nama saya Hengky Kurniawan, mahasiswa S1 Informatika yang
+                memiliki minat dalam pengembangan perangkat lunak, desain
+                digital, dan teknologi terbaru.
+              </p>
+              <p>
+                Saya senang mengeksplorasi berbagai tools, mempelajari teknologi
+                baru, serta mengembangkan proyek yang menggabungkan kreativitas
+                dan teknologi.
+              </p>
+              <p>
+                Mulai dari website, aplikasi, hingga Artificial Intelligence dan
+                Internet of Things, setiap proyek menjadi kesempatan untuk terus
+                belajar dan berkembang.
+              </p>
+            </div>
+            <dl class="facts">
+              <div>
+                <dt>Location</dt>
+                <dd>Lampung, Indonesia</dd>
+              </div>
+              <div>
+                <dt>Education</dt>
+                <dd>S1 Informatika</dd>
+              </div>
+              <div>
+                <dt>Interest</dt>
+                <dd>Technology</dd>
+              </div>
+            </dl>
+            <blockquote class="quote-card">
+              <span>“</span>
+              <p>Great things are built one line of code at a time.</p>
+              <cite>— Personal philosophy</cite>
+            </blockquote>
+          </div>
+          <div class="terminal">
+            <div class="terminal-top">
+              <span class="terminal-dots"><i></i><i></i><i></i></span
+              ><span>hengky@portfolio: ~</span
+              ><span class="terminal-online">● ONLINE</span>
+            </div>
+            <div class="terminal-content">
+              <div class="terminal-output" id="terminalOutput">
+                <p>Welcome to Hengky's interactive terminal.</p>
+                <p>Type <b>help</b> to see available commands.</p>
+              </div>
+              <form id="terminalForm">
+                <label for="terminalInput">visitor@hengky:~$</label
+                ><input
+                  id="terminalInput"
+                  autocomplete="off"
+                  spellcheck="false"
+                  placeholder="type a command..."
+                />
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section page-wrap" id="skills">
+        <div class="section-kicker">
+          <span>02 / Capabilities</span><span>Tools & technologies</span>
+        </div>
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">MY DIGITAL TOOLBOX</p>
+            <h2>
+              Things I
+              <span class="sketch-word"
+                >build with.<svg
+                  class="pencil pencil-sparkles"
+                  viewBox="0 0 60 60"
+                  aria-hidden="true"
+                >
+                  <path pathLength="1" d="M46 8v14" />
+                  <path pathLength="1" d="M39 15h14" />
+                  <path pathLength="1" d="M40 8l6 6" />
+                  <path pathLength="1" d="M46 40v10" />
+                  <path pathLength="1" d="M41 45h10" /></svg
+              ></span>
+            </h2>
+          </div>
+          <p>
+            Berbagai bahasa pemrograman, framework, dan tools yang saya
+            eksplorasi dalam pengembangan proyek digital.
+          </p>
+        </div>
+        <div class="capability-list">
+          <details class="capability" open>
+            <summary>
+              <span class="cap-index">01</span
+              ><span class="cap-title">Programming languages</span
+              ><span class="cap-summary">From markup to application logic</span
+              ><span class="cap-arrow">→</span>
+            </summary>
+            <div class="cap-content">
+              <p>
+                Languages explored across web, application, and embedded
+                projects.
+              </p>
+              <div class="tech-tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span
+                ><span>Python</span><span>PHP</span><span>Dart</span>
+              </div>
+            </div>
+          </details>
+          <details class="capability">
+            <summary>
+              <span class="cap-index">02</span
+              ><span class="cap-title">Frameworks & libraries</span
+              ><span class="cap-summary"
+                >Building interfaces and applications</span
+              ><span class="cap-arrow">→</span>
+            </summary>
+            <div class="cap-content">
+              <p>
+                Frameworks and libraries explored through practical projects.
+              </p>
+              <div class="tech-tags">
+                <span>Laravel</span><span>React</span><span>Bootstrap</span
+                ><span>Flutter</span><span>Node.js</span>
+              </div>
+            </div>
+          </details>
+          <details class="capability">
+            <summary>
+              <span class="cap-index">03</span
+              ><span class="cap-title">Data & development tools</span
+              ><span class="cap-summary"
+                >Design, version control, databases</span
+              ><span class="cap-arrow">→</span>
+            </summary>
+            <div class="cap-content">
+              <p>Tools used to design, build, and manage digital work.</p>
+              <div class="tech-tags">
+                <span>MySQL</span><span>Figma</span><span>Git</span
+                ><span>GitHub</span><span>VS Code</span><span>Arduino</span>
+              </div>
+            </div>
+          </details>
+          <details class="capability">
+            <summary>
+              <span class="cap-index">04</span
+              ><span class="cap-title">IoT & automation</span
+              ><span class="cap-summary">Connecting software with devices</span
+              ><span class="cap-arrow">→</span>
+            </summary>
+            <div class="cap-content">
+              <p>
+                Exploring connected devices, messaging, and automation tools.
+              </p>
+              <div class="tech-tags">
+                <span>Node-RED</span><span>MQTT</span><span>ESP32</span
+                ><span>Automation</span>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <section class="section page-wrap" id="projects">
+        <div class="section-kicker">
+          <span>03 / Selected work</span><span>Ideas into reality</span>
+        </div>
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">MY CREATIONS</p>
+            <h2>
+              Proof, not
+              <span class="sketch-word"
+                >portfolio.<svg
+                  class="pencil pencil-underline"
+                  viewBox="0 0 240 26"
+                  aria-hidden="true"
+                  preserveAspectRatio="none"
+                >
+                  <path pathLength="1" d="M6 16C66 7 156 6 234 12" />
+                  <path pathLength="1" d="M28 22c52-4 124-5 188-2" /></svg
+              ></span>
+            </h2>
+          </div>
+          <p>
+            Beberapa karya dan eksplorasi saya di bidang pengembangan web,
+            aplikasi, IoT, dan desain.
+          </p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button
+            class="filter-btn active"
+            data-filter="all"
+            aria-pressed="true"
+          >
+            All</button
+          ><button class="filter-btn" data-filter="web" aria-pressed="false">
+            #web</button
+          ><button class="filter-btn" data-filter="app" aria-pressed="false">
+            #application</button
+          ><button class="filter-btn" data-filter="design" aria-pressed="false">
+            #design
+          </button>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-meta">
+              <span>#web-development</span><span>Laravel · PHP</span>
+            </div>
+            <a
+              class="project-image"
+              href="https://github.com/KetoprakRebus/Sistem-Pengaduan"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Sistem Pengaduan Masyarakat project"
+              ><img
+                src="img/laravel.png"
+                alt="Sistem Pengaduan Masyarakat"
+                loading="lazy"
+              /><span class="project-open">Explore ↗</span></a
+            >
+            <div class="project-info">
+              <h3>Sistem Pengaduan Masyarakat</h3>
+              <p>
+                Aplikasi berbasis web untuk pelaporan masalah masyarakat
+                menggunakan framework Laravel.
+              </p>
+              <div class="tags">
+                <span>Laravel</span><span>PHP</span><span>Web</span>
+              </div>
+              <a
+                class="text-link"
+                href="https://github.com/KetoprakRebus/Sistem-Pengaduan"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Explore project <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card" data-category="app">
+            <div class="project-meta">
+              <span>#application</span><span>AI · Finance</span>
+            </div>
+            <a
+              class="project-image"
+              href="https://uang-uang-uang.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View FinAI project"
+              ><img src="img/pinai.png" alt="FinAI" loading="lazy" /><span
+                class="project-open"
+                >Explore ↗</span
+              ></a
+            >
+            <div class="project-info">
+              <h3>FinAI (Financial AI)</h3>
+              <p>
+                Aplikasi kecerdasan buatan untuk analisis dan manajemen
+                keuangan.
+              </p>
+              <div class="tags">
+                <span>AI</span><span>Financial</span><span>Application</span>
+              </div>
+              <a
+                class="text-link"
+                href="https://uang-uang-uang.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live demo <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-meta">
+              <span>#web-development</span><span>Public services</span>
+            </div>
+            <a
+              class="project-image"
+              href="https://smart-city-lampung.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Smart City project"
+              ><img
+                src="img/smartcity.png"
+                alt="Smart City"
+                loading="lazy"
+              /><span class="project-open">Explore ↗</span></a
+            >
+            <div class="project-info">
+              <h3>Smart City</h3>
+              <p>
+                Platform integrasi data perkotaan pintar untuk meningkatkan
+                efisiensi layanan publik.
+              </p>
+              <div class="tags"><span>Web</span><span>Smart City</span></div>
+              <a
+                class="text-link"
+                href="https://smart-city-lampung.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live demo <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card" data-category="web">
+            <div class="project-meta">
+              <span>#web-development</span><span>Bootstrap · HTML · CSS</span>
+            </div>
+            <a
+              class="project-image"
+              href="https://website-bootstrap-d975.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Portal Sekolah project"
+              ><img
+                src="img/sekolah.png"
+                alt="Portal Sekolah"
+                loading="lazy"
+              /><span class="project-open">Explore ↗</span></a
+            >
+            <div class="project-info">
+              <h3>Portal Sekolah</h3>
+              <p>
+                Sistem informasi akademik dan manajemen sekolah yang terpusat.
+              </p>
+              <div class="tags">
+                <span>Bootstrap</span><span>HTML</span><span>CSS</span>
+              </div>
+              <a
+                class="text-link"
+                href="https://website-bootstrap-d975.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Live demo <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card project-no-image" data-category="web">
+            <div class="project-meta">
+              <span>#web-development</span><span>Open Journal Systems</span>
+            </div>
+            <div class="project-image project-placeholder">
+              <i class="ph ph-books" aria-hidden="true"></i
+              ><span>OJS Jurnal</span>
+            </div>
+            <div class="project-info">
+              <h3>OJS Jurnal</h3>
+              <p>
+                Sistem manajemen publikasi jurnal ilmiah menggunakan Open
+                Journal Systems.
+              </p>
+              <div class="tags"><span>OJS</span><span>Journal</span></div>
+              <span class="text-link unavailable"
+                >Project link belum tersedia</span
+              >
+            </div>
+          </article>
+          <article class="project-card" data-category="app">
+            <div class="project-meta">
+              <span>#embedded</span><span>IoT · Hardware</span>
+            </div>
+            <a
+              class="project-image"
+              href="https://youtu.be/qKxyiD1ofPk?si=IF8RV8lNl4kZ-CwK"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View Embedded System project"
+              ><img
+                src="img/Embedded.png"
+                alt="Embedded System"
+                loading="lazy"
+              /><span class="project-open">Explore ↗</span></a
+            >
+            <div class="project-info">
+              <h3>Embedded System</h3>
+              <p>
+                Proyek pengembangan sistem tertanam untuk kontrol perangkat
+                otomatis.
+              </p>
+              <div class="tags"><span>Embedded</span><span>IoT</span></div>
+              <a
+                class="text-link"
+                href="https://youtu.be/qKxyiD1ofPk?si=IF8RV8lNl4kZ-CwK"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View project <span>↗</span></a
+              >
+            </div>
+          </article>
+          <article class="project-card" data-category="design">
+            <div class="project-meta">
+              <span>#ui-ux-design</span><span>Figma</span>
+            </div>
+            <a
+              class="project-image"
+              href="https://www.figma.com/design/NHethyrqt7ehZXE76QfLjb/Alumni--Community-?m=dev&amp;t=gXwqjZaaS0tpcKdU-1"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="View UI UX Sistem Alumni Universitas project"
+              ><img
+                src="img/figma.png"
+                alt="UI UX Sistem Alumni"
+                loading="lazy"
+              /><span class="project-open">Explore ↗</span></a
+            >
+            <div class="project-info">
+              <h3>UI/UX Sistem Alumni Universitas</h3>
+              <p>
+                Rancangan antarmuka dan pengalaman pengguna untuk platform
+                pendataan alumni kampus.
+              </p>
+              <div class="tags">
+                <span>Figma</span><span>UI</span><span>UX</span>
+              </div>
+              <a
+                class="text-link"
+                href="https://www.figma.com/design/NHethyrqt7ehZXE76QfLjb/Alumni--Community-?m=dev&amp;t=gXwqjZaaS0tpcKdU-1"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Explore project <span>↗</span></a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="github-section" id="github">
+        <div class="section page-wrap github-inner">
+          <div class="section-kicker">
+            <span>04 / Open source</span><span>My digital footprint</span>
+          </div>
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow">BUILDING IN PUBLIC</p>
+              <h2>
+                My code
+                <span class="sketch-word"
+                  >universe.<svg
+                    class="pencil pencil-underline"
+                    viewBox="0 0 220 26"
+                    aria-hidden="true"
+                    preserveAspectRatio="none"
+                  >
+                    <path pathLength="1" d="M6 16C62 7 148 6 214 12" />
+                    <path pathLength="1" d="M26 22c48-4 118-5 166-2" /></svg
+                ></span>
+              </h2>
+            </div>
+            <p>
+              A collection of ideas, experiments and projects built through
+              curiosity, creativity and code.
+            </p>
+          </div>
+          <a
+            class="github-profile"
+            href="https://github.com/KetoprakRebus"
+            target="_blank"
+            rel="noopener noreferrer"
+            ><img
+              src="https://github.com/KetoprakRebus.png"
+              alt="GitHub profile"
+              loading="lazy"
+            /><span
+              ><small>GITHUB DEVELOPER</small><strong>KetoprakRebus</strong
+              ><span>@KetoprakRebus · Informatics Student</span></span
+            ><b>Visit GitHub ↗</b></a
+          >
+          <div class="github-heading">
+            <span>Featured repositories</span
+            ><a
+              href="https://github.com/KetoprakRebus?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+              >All repositories ↗</a
+            >
+          </div>
+          <p class="github-note">
+            Project descriptions and repository links are available on GitHub.
+          </p>
+          <div class="github-tech">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span
+            ><span>Python</span><span>React</span><span>PHP</span
+            ><span>Laravel</span><span>Flutter</span><span>MySQL</span
+            ><span>Git</span><span>GitHub</span><span>VS Code</span
+            ><span>Docker</span><span>Node.js</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section playground page-wrap" id="playground">
+        <div class="section-kicker">
+          <span>05 / Digital playground</span
+          ><span>Interactive experiences</span>
+        </div>
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">EXPLORE SOMETHING DIFFERENT</p>
+            <h2>
+              Play with
+              <span class="sketch-word"
+                >technology.<svg
+                  class="pencil pencil-underline"
+                  viewBox="0 0 260 26"
+                  aria-hidden="true"
+                  preserveAspectRatio="none"
+                >
+                  <path pathLength="1" d="M6 16C72 7 170 6 254 12" />
+                  <path pathLength="1" d="M30 22c56-4 134-5 202-2" /></svg
+              ></span>
+            </h2>
+          </div>
+          <p>
+            Not everything has to be serious. Explore some little experiments I
+            built just for fun and curiosity.
+          </p>
+        </div>
+        <div class="playground-grid">
+          <article class="play-card">
+            <div class="play-card-heading">
+              <span>02 / PRODUCTIVITY MODE</span>
+              <h3>Developer Focus<span class="accent-dot">.</span></h3>
+              <p>Focus on the code. Forget the distractions.</p>
+            </div>
+            <div class="focus-widget">
+              <div class="focus-main">
+                <div class="focus-mode-buttons">
+                  <button
+                    class="focus-mode active"
+                    data-minutes="25"
+                    data-mode="focus"
+                  >
+                    Focus</button
+                  ><button
+                    class="focus-mode"
+                    data-minutes="5"
+                    data-mode="short"
+                  >
+                    Short Break</button
+                  ><button
+                    class="focus-mode"
+                    data-minutes="15"
+                    data-mode="long"
+                  >
+                    Long Break
+                  </button>
+                </div>
+                <div class="timer-container">
+                  <svg
+                    class="timer-svg"
+                    viewBox="0 0 240 240"
+                    aria-hidden="true"
+                  >
+                    <circle class="timer-track" cx="120" cy="120" r="105" />
+                    <circle
+                      class="timer-progress"
+                      id="timerProgress"
+                      cx="120"
+                      cy="120"
+                      r="105"
+                    />
+                  </svg>
+                  <div class="timer-display">
+                    <strong id="timerDisplay">25:00</strong
+                    ><span id="timerLabel">TIME TO FOCUS</span>
+                  </div>
+                </div>
+                <div class="timer-controls">
+                  <button id="timerStart" class="timer-primary" type="button">
+                    <i class="ph ph-play-fill"></i> START</button
+                  ><button
+                    id="timerReset"
+                    class="timer-secondary"
+                    type="button"
+                    aria-label="Reset timer"
+                  >
+                    <i class="ph ph-arrow-counter-clockwise"></i></button
+                  ><button
+                    id="timerSound"
+                    class="timer-secondary"
+                    type="button"
+                    aria-label="Toggle sound"
+                  >
+                    <i class="ph ph-speaker-simple-x"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="focus-side">
+                <span>YOUR FOCUS SESSION</span>
+                <h4>One step at a time.</h4>
+                <p>
+                  Work in focused intervals, take a break, and keep your mind
+                  fresh.
+                </p>
+                <div class="focus-stat">
+                  <span>STATUS</span><strong id="focusStatus">READY TO FOCUS</strong>
+                </div>
+                <div class="focus-stat">
+                  <span>COMPLETED SESSIONS</span
+                  ><strong id="focusSessions">0</strong>
+                </div>
+                <div class="focus-stat">
+                  <span>TOTAL FOCUS TIME</span
+                  ><strong id="focusMinutes">0 min</strong>
+                </div>
+                <p class="focus-tip">
+                  Small progress is still progress. Keep building.
+                </p>
+              </div>
+            </div>
+          </article>
+          <article class="play-card">
+            <div class="play-card-heading">
+              <span>03 / TECHNOLOGY EXPLORER</span>
+              <h3>Tech Orbit<span class="accent-dot">.</span></h3>
+              <p>Choose a technology and explore the digital universe.</p>
+            </div>
+            <div class="orbit-widget">
+              <div class="orbit-scene" id="orbitScene">
+                <div class="orbit-glow"></div>
+                <div class="orbit-ring ring-one"></div>
+                <div class="orbit-ring ring-two"></div>
+                <div class="orbit-ring ring-three"></div>
+                <div class="orbit-core">
+                  <div class="core-inner">
+                    <i class="ph ph-cpu"></i><span>TECH</span>
+                  </div>
+                </div>
+                <button
+                  class="orbit-tech tech-html"
+                  data-tech="HTML5"
+                  aria-label="HTML5"
+                >
+                  <i class="devicon-html5-plain colored"></i></button
+                ><button
+                  class="orbit-tech tech-css"
+                  data-tech="CSS3"
+                  aria-label="CSS3"
+                >
+                  <i class="devicon-css3-plain colored"></i></button
+                ><button
+                  class="orbit-tech tech-js"
+                  data-tech="JavaScript"
+                  aria-label="JavaScript"
+                >
+                  <i class="devicon-javascript-plain colored"></i></button
+                ><button
+                  class="orbit-tech tech-python"
+                  data-tech="Python"
+                  aria-label="Python"
+                >
+                  <i class="devicon-python-plain colored"></i></button
+                ><button
+                  class="orbit-tech tech-react"
+                  data-tech="React"
+                  aria-label="React"
+                >
+                  <i class="devicon-react-original colored"></i></button
+                ><button
+                  class="orbit-tech tech-php"
+                  data-tech="PHP"
+                  aria-label="PHP"
+                >
+                  <i class="devicon-php-plain colored"></i></button
+                ><button
+                  class="orbit-tech tech-laravel"
+                  data-tech="Laravel"
+                  aria-label="Laravel"
+                >
+                  <i class="devicon-laravel-original colored"></i></button
+                ><button
+                  class="orbit-tech tech-flutter"
+                  data-tech="Flutter"
+                  aria-label="Flutter"
+                >
+                  <i class="devicon-flutter-plain colored"></i>
+                </button>
+              </div>
+              <div class="orbit-info">
+                <span>SELECT A TECHNOLOGY</span>
+                <h3 id="orbitTitle">Technology Universe</h3>
+                <p id="orbitDescription">
+                  Click any floating technology icon to discover what it is and
+                  what it can do.
+                </p>
+                <div class="orbit-tags" id="orbitTags">
+                  <span>INNOVATION</span><span>DEVELOPMENT</span
+                  ><span>CREATIVITY</span>
+                </div>
+                <span class="orbit-hint">Click the orbiting icons</span>
+              </div>
+            </div>
+          </article>
+          <article class="play-card fact-card">
+            <div class="play-card-heading">
+              <span>04 / RANDOM KNOWLEDGE</span>
+              <h3>Developer Facts<span class="accent-dot">.</span></h3>
+              <p>A little knowledge, a little humor, a lot of curiosity.</p>
+            </div>
+            <div class="fact-widget">
+              <span class="widget-index" id="factCategory">DID YOU KNOW?</span>
+              <p id="factText">Every great developer started somewhere.</p>
+              <span class="fact-number" id="factNumber">FACT #001</span
+              ><button id="nextFact" class="fact-button" type="button">
+                Next fact ↗
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section page-wrap" id="experience">
+        <div class="section-kicker">
+          <span>06 / My journey</span><span>Learning & growth</span>
+        </div>
+        <div class="section-heading">
+          <p class="eyebrow">EXPERIENCE</p>
+          <h2>Experience <span>&amp; growth.</span></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span>EXPERIENCE</span>
+            <div>
+              <h3>Frontend & Backend Developer</h3>
+              <h4>Laravel</h4>
+              <p>
+                Merancang dan mengembangkan fitur antarmuka pengguna sekaligus
+                logika sisi server menggunakan framework PHP Laravel.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span>EXPERIENCE</span>
+            <div>
+              <h3>Admin Jurnal</h3>
+              <h4>OJS — Open Journal Systems</h4>
+              <p>
+                Mengelola dan mengadministrasi sistem publikasi jurnal akademik,
+                menangani alur penerbitan dari submission hingga tayang.
+              </p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <span>ACHIEVEMENT</span>
+            <div>
+              <h3>Finalis</h3>
+              <h4>Lomba Embedded System</h4>
+              <p>
+                Berhasil mencapai tahap final pada kompetisi di bidang rancang
+                bangun Embedded System / IoT.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="recognition" id="certificates">
+        <div class="section page-wrap recognition-inner">
+          <div class="section-kicker">
+            <span>07 / Recognition</span><span>Learning never stops</span>
+          </div>
+          <div class="section-heading split-heading">
+            <div>
+              <p class="eyebrow">MY CREDENTIALS</p>
+              <h2>Certificates<span class="accent-dot">.</span></h2>
+            </div>
+            <p>
+              Dokumentasi sertifikat dan pengalaman belajar yang telah saya
+              peroleh.
+            </p>
+          </div>
+          <div class="certificate-list">
+            <button
+              class="certificate-row"
+              data-image="img/Codingcamp.png"
+              data-title="Intro to Software Engineering"
+              data-detail="RevoU Coding Camp · Issued 10 April 2026"
+            >
+              <span class="certificate-index">01</span
+              ><span class="certificate-name"
+                >Intro to Software Engineering<small
+                  >RevoU Coding Camp · Issued 10 April 2026</small
+                ></span
+              ><span class="certificate-kind">CODING CAMP<br />10 APR 2026</span
+              ><span class="certificate-view">View ↗</span></button
+            ><button
+              class="certificate-row"
+              data-image="img/EEA.png"
+              data-title="Programming Competition"
+              data-detail="Electrical Engineering in Action · Universitas Lampung · 10 October 2025"
+            >
+              <span class="certificate-index">02</span
+              ><span class="certificate-name"
+                >Programming Competition<small
+                  >Electrical Engineering in Action · 10 October 2025</small
+                ></span
+              ><span class="certificate-kind">COMPETITION<br />10 OCT 2025</span
+              ><span class="certificate-view">View ↗</span></button
+            ><button
+              class="certificate-row"
+              data-image="img/Toefl.png"
+              data-title="Central Course TOEFL"
+              data-detail="Test date 11 April 2026 · Valid until 11 April 2028 · Total score 580"
+            >
+              <span class="certificate-index">03</span
+              ><span class="certificate-name"
+                >Central Course TOEFL<small
+                  >Tested 11 April 2026 · Valid until 11 April 2028 · Score
+                  580</small
+                ></span
+              ><span class="certificate-kind">LANGUAGE<br />580 SCORE</span
+              ><span class="certificate-view">View ↗</span></button
+            ><button
+              class="certificate-row"
+              data-image="img/MajuBarengAI.png"
+              data-title="AI Productivity and AI API Integration for Developers"
+              data-detail="Maju Bareng AI · 11–17 April 2026 · 10 learning hours · Issued 28 April 2026"
+            >
+              <span class="certificate-index">04</span
+              ><span class="certificate-name"
+                >AI Productivity and AI API Integration for Developers<small
+                  >Maju Bareng AI · 11–17 April 2026 · Issued 28 April
+                  2026</small
+                ></span
+              ><span class="certificate-kind">AI PROGRAM<br />28 APR 2026</span
+              ><span class="certificate-view">View ↗</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="tech-marquee" aria-label="Technologies and tools">
+        <div class="marquee-track">
+          <span
+            >HTML5 <i>✳</i> CSS3 <i>✳</i> JavaScript <i>✳</i> Python
+            <i>✳</i> PHP <i>✳</i> Dart <i>✳</i> Laravel <i>✳</i> React
+            <i>✳</i> Bootstrap <i>✳</i> Flutter <i>✳</i> Node.js <i>✳</i> MySQL
+            <i>✳</i> Figma <i>✳</i> Git <i>✳</i> Arduino <i>✳</i> MQTT
+            <i>✳</i> ESP32 <i>✳</i> Docker <i>✳</i></span
+          ><span aria-hidden="true"
+            >HTML5 <i>✳</i> CSS3 <i>✳</i> JavaScript <i>✳</i> Python
+            <i>✳</i> PHP <i>✳</i> Dart <i>✳</i> Laravel <i>✳</i> React
+            <i>✳</i> Bootstrap <i>✳</i> Flutter <i>✳</i> Node.js <i>✳</i> MySQL
+            <i>✳</i> Figma <i>✳</i> Git <i>✳</i> Arduino <i>✳</i> MQTT
+            <i>✳</i> ESP32 <i>✳</i> Docker <i>✳</i></span
+          >
+        </div>
+      </section>
+    </main>
+
+    <div class="stripes" aria-hidden="true"><div class="row a"><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span><span>Let’s talk</span></div><div class="row b"><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span><span>Hire Hengky</span></div><div class="row a"><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span><span>Let’s build</span></div></div>
+<footer class="contact-footer" id="contact">
+      <div class="page-wrap footer-inner">
+        <div class="section-kicker">
+          <span>08 / Get in touch</span><span>Lampung, Indonesia</span>
+        </div>
+        <p class="eyebrow">HAVE AN IDEA?</p>
+        <h2>
+          Let’s<br /><span class="sketch-word"
+            >collaborate.<svg
+              class="pencil pencil-oval"
+              viewBox="0 0 420 120"
+              aria-hidden="true"
+              preserveAspectRatio="none"
+            >
+              <path
+                pathLength="1"
+                d="M210 12c112 0 202 20 202 48s-90 48-202 48S8 88 8 60 98 12 210 12"
+              /></svg
+          ></span>
+        </h2>
+        <div class="footer-contact-row">
+          <p>
+            Punya ide, proyek, atau ingin berkolaborasi? Saya terbuka untuk
+            berdiskusi dan mengeksplorasi peluang baru.
+          </p>
+          <p class="form-note">
+            Kirim pesan langsung lewat aplikasi email kamu.
+          </p>
+        </div>
+        <form class="contact-form" id="contactForm" data-formspree="">
+          <div class="form-row">
+            <label
+              >Your name<input
+                name="name"
+                autocomplete="name"
+                required
+                maxlength="100"
+                placeholder="Nama kamu"
+            /></label>
+            <label
+              >Your email<input
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                maxlength="254"
+                placeholder="nama@email.com"
+            /></label>
+          </div>
+          <label
+            >Your message<textarea
+              name="message"
+              required
+              maxlength="3000"
+              rows="4"
+              placeholder="Ceritakan ide atau pesanmu..."
+            ></textarea>
+          </label>
+          <button class="btn-pill btn-pill-coral" type="submit">
+            <span>Compose email</span
+            ><span class="pill-arrow" aria-hidden="true">↗</span>
+          </button>
+        </form>
+        <button
+          class="email-copy"
+          id="copyEmail"
+          type="button"
+          data-email="hengkykurniawan219@gmail.com"
+        >
+          <span>hengkykurniawan219@gmail.com</span
+          ><span class="copy-status" aria-live="polite">Copy email</span>
+        </button>
+        <div class="footer-bottom">
+          <div class="footer-socials">
+            <a
+              href="https://github.com/KetoprakRebus"
+              target="_blank"
+              rel="noopener noreferrer"
+              >GitHub ↗</a
+            >
+            <a
+              href="https://www.linkedin.com/in/hengky-kurniawan-4704b2332/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LinkedIn ↗</a
+            >
+            <a
+              href="https://www.instagram.com/_hengkyyyy16?igsh=dXUwb3dtd3FoY3A4"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Instagram ↗</a
+            >
+            <a
+              href="https://x.com/Ayamgoyhengg99"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Twitter / X ↗</a
+            >
+          </div>
+          <span
+            >© <span id="year"></span> Hengky Kurniawan. Made with
+            curiosity.</span
+          >
+          <a href="#home">Back to top ↑</a>
+        </div>
       </div>
-    </section>
+    </footer>
 
-    <section class="section page-wrap" id="skills">
-      <div class="section-kicker"><span>02 / Capabilities</span><span>Tools & technologies</span></div>
-      <div class="section-heading split-heading"><div><p class="eyebrow">MY DIGITAL TOOLBOX</p><h2>Things I <span class="sketch-word">build with.<svg class="pencil pencil-sparkles" viewBox="0 0 60 60" aria-hidden="true"><path pathLength="1" d="M46 8v14"/><path pathLength="1" d="M39 15h14"/><path pathLength="1" d="M40 8l6 6"/><path pathLength="1" d="M46 40v10"/><path pathLength="1" d="M41 45h10"/></svg></span></h2></div><p>Berbagai bahasa pemrograman, framework, dan tools yang saya eksplorasi dalam pengembangan proyek digital.</p></div>
-      <div class="capability-list">
-        <details class="capability" open><summary><span class="cap-index">01</span><span class="cap-title">Programming languages</span><span class="cap-summary">From markup to application logic</span><span class="cap-arrow">→</span></summary><div class="cap-content"><p>Languages explored across web, application, and embedded projects.</p><div class="tech-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>PHP</span><span>Dart</span></div></div></details>
-        <details class="capability"><summary><span class="cap-index">02</span><span class="cap-title">Frameworks & libraries</span><span class="cap-summary">Building interfaces and applications</span><span class="cap-arrow">→</span></summary><div class="cap-content"><p>Frameworks and libraries explored through practical projects.</p><div class="tech-tags"><span>Laravel</span><span>React</span><span>Bootstrap</span><span>Flutter</span><span>Node.js</span></div></div></details>
-        <details class="capability"><summary><span class="cap-index">03</span><span class="cap-title">Data & development tools</span><span class="cap-summary">Design, version control, databases</span><span class="cap-arrow">→</span></summary><div class="cap-content"><p>Tools used to design, build, and manage digital work.</p><div class="tech-tags"><span>MySQL</span><span>Figma</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>Arduino</span></div></div></details>
-        <details class="capability"><summary><span class="cap-index">04</span><span class="cap-title">IoT & automation</span><span class="cap-summary">Connecting software with devices</span><span class="cap-arrow">→</span></summary><div class="cap-content"><p>Exploring connected devices, messaging, and automation tools.</p><div class="tech-tags"><span>Node-RED</span><span>MQTT</span><span>ESP32</span><span>Automation</span></div></div></details>
-      </div>
-    </section>
-
-    <section class="section page-wrap" id="projects">
-      <div class="section-kicker"><span>03 / Selected work</span><span>Ideas into reality</span></div>
-      <div class="section-heading split-heading"><div><p class="eyebrow">MY CREATIONS</p><h2>Proof, not <span class="sketch-word">portfolio.<svg class="pencil pencil-underline" viewBox="0 0 240 26" aria-hidden="true" preserveAspectRatio="none"><path pathLength="1" d="M6 16C66 7 156 6 234 12"/><path pathLength="1" d="M28 22c52-4 124-5 188-2"/></svg></span></h2></div><p>Beberapa karya dan eksplorasi saya di bidang pengembangan web, aplikasi, IoT, dan desain.</p></div>
-      <div class="filters" role="group" aria-label="Filter projects"><button class="filter-btn active" data-filter="all" aria-pressed="true">All</button><button class="filter-btn" data-filter="web" aria-pressed="false">#web</button><button class="filter-btn" data-filter="app" aria-pressed="false">#application</button><button class="filter-btn" data-filter="design" aria-pressed="false">#design</button></div>
-      <div class="projects-grid">
-        <article class="project-card" data-category="web"><div class="project-meta"><span>#web-development</span><span>Laravel · PHP</span></div><a class="project-image" href="https://github.com/KetoprakRebus/Sistem-Pengaduan" target="_blank" rel="noopener noreferrer" aria-label="View Sistem Pengaduan Masyarakat project"><img src="img/laravel.png" alt="Sistem Pengaduan Masyarakat" loading="lazy"><span class="project-open">Explore ↗</span></a><div class="project-info"><h3>Sistem Pengaduan Masyarakat</h3><p>Aplikasi berbasis web untuk pelaporan masalah masyarakat menggunakan framework Laravel.</p><div class="tags"><span>Laravel</span><span>PHP</span><span>Web</span></div><a class="text-link" href="https://github.com/KetoprakRebus/Sistem-Pengaduan" target="_blank" rel="noopener noreferrer">Explore project <span>↗</span></a></div></article>
-        <article class="project-card" data-category="app"><div class="project-meta"><span>#application</span><span>AI · Finance</span></div><a class="project-image" href="https://uang-uang-uang.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View FinAI project"><img src="img/pinai.png" alt="FinAI" loading="lazy"><span class="project-open">Explore ↗</span></a><div class="project-info"><h3>FinAI (Financial AI)</h3><p>Aplikasi kecerdasan buatan untuk analisis dan manajemen keuangan.</p><div class="tags"><span>AI</span><span>Financial</span><span>Application</span></div><a class="text-link" href="https://uang-uang-uang.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></article>
-        <article class="project-card" data-category="web"><div class="project-meta"><span>#web-development</span><span>Public services</span></div><a class="project-image" href="https://smart-city-lampung.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View Smart City project"><img src="img/smartcity.png" alt="Smart City" loading="lazy"><span class="project-open">Explore ↗</span></a><div class="project-info"><h3>Smart City</h3><p>Platform integrasi data perkotaan pintar untuk meningkatkan efisiensi layanan publik.</p><div class="tags"><span>Web</span><span>Smart City</span></div><a class="text-link" href="https://smart-city-lampung.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></article>
-        <article class="project-card" data-category="web"><div class="project-meta"><span>#web-development</span><span>Bootstrap · HTML · CSS</span></div><a class="project-image" href="https://website-bootstrap-d975.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="View Portal Sekolah project"><img src="img/sekolah.png" alt="Portal Sekolah" loading="lazy"><span class="project-open">Explore ↗</span></a><div class="project-info"><h3>Portal Sekolah</h3><p>Sistem informasi akademik dan manajemen sekolah yang terpusat.</p><div class="tags"><span>Bootstrap</span><span>HTML</span><span>CSS</span></div><a class="text-link" href="https://website-bootstrap-d975.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></article>
-        <article class="project-card project-no-image" data-category="web"><div class="project-meta"><span>#web-development</span><span>Open Journal Systems</span></div><div class="project-image project-placeholder"><i class="ph ph-books" aria-hidden="true"></i><span>OJS Jurnal</span></div><div class="project-info"><h3>OJS Jurnal</h3><p>Sistem manajemen publikasi jurnal ilmiah menggunakan Open Journal Systems.</p><div class="tags"><span>OJS</span><span>Journal</span></div><span class="text-link unavailable">Project link belum tersedia</span></div></article>
-        <article class="project-card" data-category="app"><div class="project-meta"><span>#embedded</span><span>IoT · Hardware</span></div><a class="project-image" href="https://youtu.be/qKxyiD1ofPk?si=IF8RV8lNl4kZ-CwK" target="_blank" rel="noopener noreferrer" aria-label="View Embedded System project"><img src="img/Embedded.png" alt="Embedded System" loading="lazy"><span class="project-open">Explore ↗</span></a><div class="project-info"><h3>Embedded System</h3><p>Proyek pengembangan sistem tertanam untuk kontrol perangkat otomatis.</p><div class="tags"><span>Embedded</span><span>IoT</span></div><a class="text-link" href="https://youtu.be/qKxyiD1ofPk?si=IF8RV8lNl4kZ-CwK" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a></div></article>
-        <article class="project-card" data-category="design"><div class="project-meta"><span>#ui-ux-design</span><span>Figma</span></div><a class="project-image" href="https://www.figma.com/design/NHethyrqt7ehZXE76QfLjb/Alumni--Community-?m=dev&amp;t=gXwqjZaaS0tpcKdU-1" target="_blank" rel="noopener noreferrer" aria-label="View UI UX Sistem Alumni Universitas project"><img src="img/figma.png" alt="UI UX Sistem Alumni" loading="lazy"><span class="project-open">Explore ↗</span></a><div class="project-info"><h3>UI/UX Sistem Alumni Universitas</h3><p>Rancangan antarmuka dan pengalaman pengguna untuk platform pendataan alumni kampus.</p><div class="tags"><span>Figma</span><span>UI</span><span>UX</span></div><a class="text-link" href="https://www.figma.com/design/NHethyrqt7ehZXE76QfLjb/Alumni--Community-?m=dev&amp;t=gXwqjZaaS0tpcKdU-1" target="_blank" rel="noopener noreferrer">Explore project <span>↗</span></a></div></article>
-      </div>
-    </section>
-
-    <section class="github-section" id="github">
-      <div class="section page-wrap github-inner">
-        <div class="section-kicker"><span>04 / Open source</span><span>My digital footprint</span></div>
-        <div class="section-heading split-heading"><div><p class="eyebrow">BUILDING IN PUBLIC</p><h2>My code <span class="sketch-word">universe.<svg class="pencil pencil-underline" viewBox="0 0 220 26" aria-hidden="true" preserveAspectRatio="none"><path pathLength="1" d="M6 16C62 7 148 6 214 12"/><path pathLength="1" d="M26 22c48-4 118-5 166-2"/></svg></span></h2></div><p>A collection of ideas, experiments and projects built through curiosity, creativity and code.</p></div>
-        <a class="github-profile" href="https://github.com/KetoprakRebus" target="_blank" rel="noopener noreferrer"><img src="https://github.com/KetoprakRebus.png" alt="GitHub profile" loading="lazy"><span><small>GITHUB DEVELOPER</small><strong>KetoprakRebus</strong><span>@KetoprakRebus · Informatics Student</span></span><b>Visit GitHub ↗</b></a>
-        <div class="github-heading"><span>Featured repositories</span><a href="https://github.com/KetoprakRebus?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories ↗</a></div>
-        <p class="github-note">Project descriptions and repository links are available on GitHub.</p>
-        <div class="github-tech"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Python</span><span>React</span><span>PHP</span><span>Laravel</span><span>Flutter</span><span>MySQL</span><span>Git</span><span>GitHub</span><span>VS Code</span><span>Docker</span><span>Node.js</span></div>
-      </div>
-    </section>
-
-    <section class="section playground page-wrap" id="playground">
-      <div class="section-kicker"><span>05 / Digital playground</span><span>Interactive experiences</span></div>
-      <div class="section-heading split-heading"><div><p class="eyebrow">EXPLORE SOMETHING DIFFERENT</p><h2>Play with <span class="sketch-word">technology.<svg class="pencil pencil-underline" viewBox="0 0 260 26" aria-hidden="true" preserveAspectRatio="none"><path pathLength="1" d="M6 16C72 7 170 6 254 12"/><path pathLength="1" d="M30 22c56-4 134-5 202-2"/></svg></span></h2></div><p>Not everything has to be serious. Explore some little experiments I built just for fun and curiosity.</p></div>
-      <div class="playground-grid">
-        <article class="play-card"><div class="play-card-heading"><span>02 / PRODUCTIVITY MODE</span><h3>Developer Focus<span class="accent-dot">.</span></h3><p>Focus on the code. Forget the distractions.</p></div><div class="focus-widget"><div class="focus-main"><div class="focus-mode-buttons"><button class="focus-mode active" data-minutes="25" data-mode="focus">Focus</button><button class="focus-mode" data-minutes="5" data-mode="short">Short Break</button><button class="focus-mode" data-minutes="15" data-mode="long">Long Break</button></div><div class="timer-container"><svg class="timer-svg" viewBox="0 0 240 240" aria-hidden="true"><circle class="timer-track" cx="120" cy="120" r="105"/><circle class="timer-progress" id="timerProgress" cx="120" cy="120" r="105"/></svg><div class="timer-display"><strong id="timerDisplay">25:00</strong><span id="timerLabel">TIME TO FOCUS</span></div></div><div class="timer-controls"><button id="timerStart" class="timer-primary" type="button"><i class="ph ph-play-fill"></i> START</button><button id="timerReset" class="timer-secondary" type="button" aria-label="Reset timer"><i class="ph ph-arrow-counter-clockwise"></i></button><button id="timerSound" class="timer-secondary" type="button" aria-label="Toggle sound"><i class="ph ph-speaker-simple-x"></i></button></div></div><div class="focus-side"><span>YOUR FOCUS SESSION</span><h4>One step at a time.</h4><p>Work in focused intervals, take a break, and keep your mind fresh.</p><div class="focus-stat"><span>COMPLETED SESSIONS</span><strong id="focusSessions">0</strong></div><div class="focus-stat"><span>TOTAL FOCUS TIME</span><strong id="focusMinutes">0 min</strong></div><p class="focus-tip">Small progress is still progress. Keep building.</p></div></div></article>
-        <article class="play-card"><div class="play-card-heading"><span>03 / TECHNOLOGY EXPLORER</span><h3>Tech Orbit<span class="accent-dot">.</span></h3><p>Choose a technology and explore the digital universe.</p></div><div class="orbit-widget"><div class="orbit-scene" id="orbitScene"><div class="orbit-glow"></div><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-ring ring-three"></div><div class="orbit-core"><div class="core-inner"><i class="ph ph-cpu"></i><span>TECH</span></div></div><button class="orbit-tech tech-html" data-tech="HTML5" aria-label="HTML5"><i class="devicon-html5-plain colored"></i></button><button class="orbit-tech tech-css" data-tech="CSS3" aria-label="CSS3"><i class="devicon-css3-plain colored"></i></button><button class="orbit-tech tech-js" data-tech="JavaScript" aria-label="JavaScript"><i class="devicon-javascript-plain colored"></i></button><button class="orbit-tech tech-python" data-tech="Python" aria-label="Python"><i class="devicon-python-plain colored"></i></button><button class="orbit-tech tech-react" data-tech="React" aria-label="React"><i class="devicon-react-original colored"></i></button><button class="orbit-tech tech-php" data-tech="PHP" aria-label="PHP"><i class="devicon-php-plain colored"></i></button><button class="orbit-tech tech-laravel" data-tech="Laravel" aria-label="Laravel"><i class="devicon-laravel-original colored"></i></button><button class="orbit-tech tech-flutter" data-tech="Flutter" aria-label="Flutter"><i class="devicon-flutter-plain colored"></i></button></div><div class="orbit-info"><span>SELECT A TECHNOLOGY</span><h3 id="orbitTitle">Technology Universe</h3><p id="orbitDescription">Click any floating technology icon to discover what it is and what it can do.</p><div class="orbit-tags" id="orbitTags"><span>INNOVATION</span><span>DEVELOPMENT</span><span>CREATIVITY</span></div><span class="orbit-hint">Click the orbiting icons</span></div></div></article>
-        <article class="play-card fact-card"><div class="play-card-heading"><span>04 / RANDOM KNOWLEDGE</span><h3>Developer Facts<span class="accent-dot">.</span></h3><p>A little knowledge, a little humor, a lot of curiosity.</p></div><div class="fact-widget"><span class="widget-index" id="factCategory">DID YOU KNOW?</span><p id="factText">Every great developer started somewhere.</p><span class="fact-number" id="factNumber">FACT #001</span><button id="nextFact" class="fact-button" type="button">Next fact ↗</button></div></article>
-      </div>
-    </section>
-
-    <section class="section page-wrap" id="experience">
-      <div class="section-kicker"><span>06 / My journey</span><span>Learning & growth</span></div><div class="section-heading"><p class="eyebrow">EXPERIENCE</p><h2>Experience <span>&amp; growth.</span></h2></div>
-      <div class="timeline"><article class="timeline-item"><span>EXPERIENCE</span><div><h3>Frontend & Backend Developer</h3><h4>Laravel</h4><p>Merancang dan mengembangkan fitur antarmuka pengguna sekaligus logika sisi server menggunakan framework PHP Laravel.</p></div></article><article class="timeline-item"><span>EXPERIENCE</span><div><h3>Admin Jurnal</h3><h4>OJS — Open Journal Systems</h4><p>Mengelola dan mengadministrasi sistem publikasi jurnal akademik, menangani alur penerbitan dari submission hingga tayang.</p></div></article><article class="timeline-item"><span>ACHIEVEMENT</span><div><h3>Finalis</h3><h4>Lomba Embedded System</h4><p>Berhasil mencapai tahap final pada kompetisi di bidang rancang bangun Embedded System / IoT.</p></div></article></div>
-    </section>
-
-    <section class="recognition" id="certificates">
-      <div class="section page-wrap recognition-inner"><div class="section-kicker"><span>07 / Recognition</span><span>Learning never stops</span></div><div class="section-heading split-heading"><div><p class="eyebrow">MY CREDENTIALS</p><h2>Certificates<span class="accent-dot">.</span></h2></div><p>Dokumentasi sertifikat dan pengalaman belajar yang telah saya peroleh.</p></div>
-        <div class="certificate-list"><button class="certificate-row" data-image="img/Codingcamp.png" data-title="Intro to Software Engineering" data-detail="RevoU Coding Camp · Issued 10 April 2026"><span class="certificate-index">01</span><span class="certificate-name">Intro to Software Engineering<small>RevoU Coding Camp · Issued 10 April 2026</small></span><span class="certificate-kind">CODING CAMP<br>10 APR 2026</span><span class="certificate-view">View ↗</span></button><button class="certificate-row" data-image="img/EEA.png" data-title="Programming Competition" data-detail="Electrical Engineering in Action · Universitas Lampung · 10 October 2025"><span class="certificate-index">02</span><span class="certificate-name">Programming Competition<small>Electrical Engineering in Action · 10 October 2025</small></span><span class="certificate-kind">COMPETITION<br>10 OCT 2025</span><span class="certificate-view">View ↗</span></button><button class="certificate-row" data-image="img/Toefl.png" data-title="Central Course TOEFL" data-detail="Test date 11 April 2026 · Valid until 11 April 2028 · Total score 580"><span class="certificate-index">03</span><span class="certificate-name">Central Course TOEFL<small>Tested 11 April 2026 · Valid until 11 April 2028 · Score 580</small></span><span class="certificate-kind">LANGUAGE<br>580 SCORE</span><span class="certificate-view">View ↗</span></button><button class="certificate-row" data-image="img/MajuBarengAI.png" data-title="AI Productivity and AI API Integration for Developers" data-detail="Maju Bareng AI · 11–17 April 2026 · 10 learning hours · Issued 28 April 2026"><span class="certificate-index">04</span><span class="certificate-name">AI Productivity and AI API Integration for Developers<small>Maju Bareng AI · 11–17 April 2026 · Issued 28 April 2026</small></span><span class="certificate-kind">AI PROGRAM<br>28 APR 2026</span><span class="certificate-view">View ↗</span></button></div>
-      </div>
-    </section>
-
-    <section class="tech-marquee" aria-label="Technologies and tools"><div class="marquee-track"><span>HTML5 <i>✳</i> CSS3 <i>✳</i> JavaScript <i>✳</i> Python <i>✳</i> PHP <i>✳</i> Dart <i>✳</i> Laravel <i>✳</i> React <i>✳</i> Bootstrap <i>✳</i> Flutter <i>✳</i> Node.js <i>✳</i> MySQL <i>✳</i> Figma <i>✳</i> Git <i>✳</i> Arduino <i>✳</i> MQTT <i>✳</i> ESP32 <i>✳</i> Docker <i>✳</i></span><span aria-hidden="true">HTML5 <i>✳</i> CSS3 <i>✳</i> JavaScript <i>✳</i> Python <i>✳</i> PHP <i>✳</i> Dart <i>✳</i> Laravel <i>✳</i> React <i>✳</i> Bootstrap <i>✳</i> Flutter <i>✳</i> Node.js <i>✳</i> MySQL <i>✳</i> Figma <i>✳</i> Git <i>✳</i> Arduino <i>✳</i> MQTT <i>✳</i> ESP32 <i>✳</i> Docker <i>✳</i></span></div></section>
-  </main>
-
-  <footer class="contact-footer" id="contact"><div class="page-wrap footer-inner"><div class="section-kicker"><span>08 / Get in touch</span><span>Lampung, Indonesia</span></div><p class="eyebrow">HAVE AN IDEA?</p><h2>Let’s<br><span class="sketch-word">collaborate.<svg class="pencil pencil-oval" viewBox="0 0 420 120" aria-hidden="true" preserveAspectRatio="none"><path pathLength="1" d="M210 12c112 0 202 20 202 48s-90 48-202 48S8 88 8 60 98 12 210 12"/></svg></span></h2><div class="footer-contact-row"><p>Punya ide, proyek, atau ingin berkolaborasi? Saya terbuka untuk berdiskusi dan mengeksplorasi peluang baru.</p><p class="form-note">Kirim pesan langsung lewat aplikasi email kamu.</p></div><form class="contact-form" id="contactForm"><div class="form-row"><label>Your name<input name="name" autocomplete="name" required maxlength="100" placeholder="Nama kamu"></label><label>Your email<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="nama@email.com"></label></div><label>Your message<textarea name="message" required maxlength="3000" rows="4" placeholder="Ceritakan ide atau pesanmu..."></textarea></label><button class="btn-pill btn-pill-coral" type="submit"><span>Compose email</span><span class="pill-arrow" aria-hidden="true">↗</span></button></form><button class="email-copy" id="copyEmail" type="button" data-email="hengkykurniawan219@gmail.com"><span>hengkykurniawan219@gmail.com</span><span class="copy-status" aria-live="polite">Copy email</span></button><div class="footer-bottom"><div class="footer-socials"><a href="https://github.com/KetoprakRebus" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/hengky-kurniawan-4704b2332/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://www.instagram.com/_hengkyyyy16?igsh=dXUwb3dtd3FoY3A4" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://x.com/Ayamgoyhengg99" target="_blank" rel="noopener noreferrer">Twitter / X ↗</a></div><span>© <span id="year"></span> Hengky Kurniawan. Made with curiosity.</span><a href="#home">Back to top ↑</a></div></div></footer>
-
-  <div class="modal" id="imageModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Certificate preview"><button id="closeModal" type="button" aria-label="Close certificate preview">×</button><img id="modalImage" src="" alt="Certificate preview"><p id="modalTitle"></p></div>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="script.js"></script>
-</body>
+    <div
+      class="modal"
+      id="imageModal"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Certificate preview"
+    >
+      <button
+        id="closeModal"
+        type="button"
+        aria-label="Close certificate preview"
+      >
+        ×</button
+      ><img id="modalImage" alt="Certificate preview" />
+      <p id="modalTitle"></p>
+    </div>
+    <script type="module" src="/script.js"></script>
+    <script type="module" src="/fx.js"></script>
+  </body>
 </html>
